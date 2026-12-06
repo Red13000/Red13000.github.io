@@ -30,11 +30,19 @@ if(texts[language]){
  document.documentElement.dir=language==="ar"?"rtl":"ltr";
  ["title","open","store","hint","error"].forEach((key,i)=>document.getElementById(key).textContent=texts[language][i]);
 }
-if(/^[0-9a-fA-F]{8}(?:-[0-9a-fA-F]{4}){3}-[0-9a-fA-F]{12}\.[A-Za-z0-9_-]{1,64}$/.test(id)){
+// Autres jeux (déc. 2026) : « touti-1A2B3C4D », le jeu puis le code de 8 signes de sa table privée.
+const names={touti:"Touti",dama:"Dama",zbb:"Zim Boum Bah",hezz:"Hezz Jouj",parchis:"Parchís",dominos:"Dominos",belote:"Belote",rami:"Rami"};
+const game=/^(touti|dama|zbb|hezz|parchis|dominos|belote|rami)-([0-9A-Fa-f]{8})$/.exec(id);
+if(game||/^[0-9a-fA-F]{8}(?:-[0-9a-fA-F]{4}){3}-[0-9a-fA-F]{12}\.[A-Za-z0-9_-]{1,64}$/.test(id)){
  const store="https://play.google.com/store/apps/details?id=com.redahayek.ronda&referrer="+encodeURIComponent("ronda_table="+id);
  document.getElementById("store").href=store;
  document.getElementById("open").href="intent://table/"+id+"#Intent;scheme=rondayallah;package=com.redahayek.ronda;S.browser_fallback_url="+encodeURIComponent(store)+";end";
- document.getElementById("code").textContent=id;
+ document.getElementById("code").textContent=game?game[2].toUpperCase():id;
+ if(game){
+  const n=names[game[1]],l=texts[language]?language:"fr";
+  document.getElementById("title").textContent={fr:"Rejoins la table "+n,en:"Join the "+n+" table",ar:"انضم إلى طاولة "+n,es:"Únete a la mesa de "+n}[l];
+  document.getElementById("hint").textContent={fr:"Tu peux aussi coller ce code dans la table privée de "+n+".",en:"You can also paste this code into a private "+n+" table.",ar:"يمكنك أيضاً لصق هذا الرمز في الطاولة الخاصة داخل "+n+".",es:"También puedes pegar este código en la mesa privada de "+n+"."}[l];
+ }
  document.getElementById("error").hidden=true;
  document.getElementById("invite").hidden=false;
  if(!/Android/i.test(navigator.userAgent)) document.getElementById("open").hidden=true;
