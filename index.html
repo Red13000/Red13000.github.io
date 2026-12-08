@@ -4,11 +4,11 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Atlas Forge Studios</title>
-<meta name="description" content="Découvrez les jeux Android d’Atlas Forge Studios : BOSS OFF, Save the Pup, Draw &amp; Roll, Stack Up! et Pin Pop!, nos prochaines sorties, Noyau en test interne et Lumen Drift en développement.">
+<meta name="description" content="Atlas Forge Studios, studio de jeux mobiles à Casablanca : Ronda Yallah, neuf jeux marocains en une appli, et dix jeux Android sur Google Play, dont Volt Riff, Brasier, Noyau et Sheep Swirl.">
 <meta name="theme-color" content="#0D131B">
 <meta name="google-site-verification" content="yFpZ-4ij834CzxWWnjwK_op5CE3JLJ1nUfF7uVTM59s">
 <meta property="og:title" content="Atlas Forge Studios">
-<meta property="og:description" content="Nos jeux Android disponibles, nos projets en développement et la boutique Atlas Forge Studios en préparation.">
+<meta property="og:description" content="Ronda Yallah et nos dix jeux Android sur Google Play, nos projets en développement et nos vidéos marketing.">
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://atlasforge-studios.com/">
 <meta property="og:image" content="https://atlasforge-studios.com/assets/logo-full.jpg">
@@ -234,6 +234,16 @@ section { padding-block: clamp(56px, 8vw, 104px); }
 .mini li { font-size: 0.85rem; padding: 3px 10px; border: 1px solid var(--rule); border-radius: 4px; color: var(--snow); }
 .app .state { font-size: 0.88rem; color: var(--mist); border-top: 1px solid var(--rule); padding-top: 12px; }
 @media (max-width: 860px) { .duo { grid-template-columns: minmax(0, 1fr); } }
+/* Ronda Yallah en vedette : captures à gauche, texte à droite */
+.featured { margin-top: clamp(28px, 4vw, 40px); }
+.featured .app { grid-template-columns: minmax(0, 1.1fr) minmax(0, 1fr); grid-template-rows: auto; }
+.featured .shots { aspect-ratio: auto; height: 100%; min-height: 420px; border-bottom: 0; border-right: 1px solid var(--rule); }
+.featured .body { padding: clamp(22px, 3vw, 36px); align-content: center; }
+.featured h3 { font-size: var(--step-3); }
+.app .actions { margin-top: 6px; }
+.app .btn { font-size: 0.92rem; padding: 10px 14px; }
+.dot.live + span, .chip .dot.live ~ span { color: var(--snow); }
+@media (max-width: 860px) { .featured .app { grid-template-columns: minmax(0, 1fr); } .featured .shots { min-height: 0; aspect-ratio: 16 / 9; border-right: 0; border-bottom: 1px solid var(--rule); } }
 @media (max-width: 420px) { .app .body { padding: 16px; } }
 
 /* Vidéos marketing */
@@ -353,7 +363,7 @@ footer a { color: var(--snow); text-decoration-color: var(--gold); text-underlin
     <nav class="nav" aria-label="Sections">
       <a href="#projets"><span data-l="fr">Jeux</span><span data-l="en">Games</span></a>
       <a href="#boutique"><span data-l="fr">Boutique</span><span data-l="en">Shop</span></a>
-      <a href="#testeurs"><span data-l="fr">À venir</span><span data-l="en">Coming soon</span></a>
+      <a href="#ronda">Ronda Yallah</a>
       <a href="#marketing"><span data-l="fr">Vidéos</span><span data-l="en">Videos</span></a>
       <a href="#methode"><span data-l="fr">Méthode</span><span data-l="en">How we work</span></a>
       <a href="#contact">Contact</a>
@@ -384,10 +394,9 @@ footer a { color: var(--snow); text-decoration-color: var(--gold); text-underlin
         <a class="btn ghost" href="#boutique"><span data-l="fr">La boutique</span><span data-l="en">Our shop</span></a>
       </div>
       <ul class="board" aria-label="État des jeux / Game status">
-        <li><i class="dot live" aria-hidden="true"></i><b><span data-l="fr">5 jeux</span><span data-l="en">5 games</span></b><span data-l="fr">Disponibles sur Google Play</span><span data-l="en">Available on Google Play</span></li>
-        <li><i class="dot test" aria-hidden="true"></i><b>VOLT RIFF · BRASIER</b><span data-l="fr">Sorties en cours d’examen</span><span data-l="en">Releases under review</span></li>
-        <li><i class="dot test" aria-hidden="true"></i><b>NOYAU</b><span data-l="fr">En test interne</span><span data-l="en">In internal testing</span></li>
-        <li><i class="dot test" aria-hidden="true"></i><b>RONDA YALLAH</b><span data-l="fr">Jeu de cartes en test</span><span data-l="en">Card game in testing</span></li>
+        <li><i class="dot live" aria-hidden="true"></i><b><span data-l="fr">10 jeux</span><span data-l="en">10 games</span></b><span data-l="fr">Disponibles sur Google Play</span><span data-l="en">Available on Google Play</span></li>
+        <li><i class="dot live" aria-hidden="true"></i><b>RONDA YALLAH</b><span data-l="fr">Nouveau : 9 jeux marocains en une appli</span><span data-l="en">New: 9 Moroccan games in one app</span></li>
+        <li><i class="dot live" aria-hidden="true"></i><b>VOLT RIFF · BRASIER · NOYAU</b><span data-l="fr">Sortis sur Google Play</span><span data-l="en">Out now on Google Play</span></li>
         <li><i class="dot dev" aria-hidden="true"></i><b>LUMEN DRIFT</b><span data-l="fr">Aventure 3D en développement</span><span data-l="en">3D adventure in development</span></li>
       </ul>
     </div>
@@ -404,11 +413,120 @@ footer a { color: var(--snow); text-decoration-color: var(--gold); text-underlin
   <div class="wrap sec-head">
     <p class="label"><span data-l="fr">Le catalogue du studio</span><span data-l="en">The studio catalogue</span></p>
     <h2 id="projets-t"><span data-l="fr">À vous de jouer</span><span data-l="en">Your turn to play</span></h2>
-    <p class="lead"><span data-l="fr">Cinq jeux à découvrir sur Google Play, du puzzle dessiné à l’arcade. Nos prochaines sorties, notre jeu en test interne et nos projets en développement sont présentés séparément ci-dessous.</span><span data-l="en">Five games to discover on Google Play, from drawing puzzles to arcade games. Our upcoming releases, our game in internal testing and projects in development are listed separately below.</span></p>
+    <p class="lead"><span data-l="fr">Dix jeux à découvrir sur Google Play, des cartes du café marocain au rock, de l’arcade au puzzle. Notre nouveauté, Ronda Yallah, ouvre le catalogue.</span><span data-l="en">Ten games to discover on Google Play, from Moroccan café card games to rock guitar, arcade and puzzles. Our newest release, Ronda Yallah, opens the catalogue.</span></p>
+  </div>
+
+  <div class="wrap featured" id="ronda">
+    <article class="app" aria-labelledby="ronda-t">
+      <div class="shots tall">
+        <a href="assets/ry-accueil.webp"><img src="assets/ry-accueil.webp" width="720" height="1280" loading="lazy" alt="Ronda Yallah, l’accueil : un jeu à la fois, ici la Ronda, avec le bouton « Allons-y »."></a>
+        <a href="assets/ry-ronda.webp"><img src="assets/ry-ronda.webp" width="720" height="1280" loading="lazy" alt="Une partie de Ronda à quatre sur une table en bois, avec les cartes espagnoles en main."></a>
+        <a href="assets/ry-parchis.webp"><img src="assets/ry-parchis.webp" width="720" height="1280" loading="lazy" alt="Une partie de Parchís à quatre joueurs dans Ronda Yallah."></a>
+      </div>
+      <div class="body">
+        <span class="chip"><i class="dot live" aria-hidden="true"></i><span data-l="fr">Nouveau · Sorti le 3 décembre 2026</span><span data-l="en">New · Released 3 December 2026</span></span>
+        <h3 id="ronda-t">RONDA YALLAH<small data-l="fr">Le café marocain dans ta poche</small><small data-l="en">The Moroccan café in your pocket</small></h3>
+        <p class="tag"><span data-l="fr">Cartes et jeux de société marocains</span><span data-l="en">Moroccan card and board games</span></p>
+        <p>
+          <span data-l="fr">Neuf jeux qu’on joue dans les cafés et les maisons au Maroc, réunis dans une seule appli : Ronda, Touti, Hezz Jouj, Belote, Rami, Dama, Dominos, Parchís et Zim Boum Bah. On joue en ligne de deux à quatre, en table privée avec la famille, au Maroc comme en Europe, ou contre l’ordinateur sans réseau. Les personnages parlent en darija, appellent le joueur par son prénom et commandent le thé.</span>
+          <span data-l="en">Nine games played in Moroccan cafés and homes, brought together in one app: Ronda, Touti, Hezz Jouj, Belote, Rami, Dama, Dominos, Parchís and Zim Boum Bah. Play online with 2 to 4 players, at a private table with family in Morocco or abroad, or offline against the computer. The characters speak Moroccan Darija, call players by name and order tea.</span>
+        </p>
+        <ul class="mini">
+          <li><span data-l="fr">9 jeux</span><span data-l="en">9 games</span></li>
+          <li><span data-l="fr">En ligne de 2 à 4</span><span data-l="en">Online, 2 to 4 players</span></li>
+          <li><span data-l="fr">Tables privées entre amis</span><span data-l="en">Private tables with friends</span></li>
+          <li><span data-l="fr">Voix en darija</span><span data-l="en">Darija voices</span></li>
+          <li><span data-l="fr">Classements et tournois</span><span data-l="en">Leaderboards and tournaments</span></li>
+          <li><span data-l="fr">5 langues</span><span data-l="en">5 languages</span></li>
+        </ul>
+        <p class="state"><span data-l="fr">Disponible sur Android. Monnaie du jeu sans valeur réelle, aucun gain d’argent. Réservé aux 18 ans et plus. Version iPhone en préparation.</span><span data-l="en">Available on Android. In-game currency with no real-world value, no real-money prizes. For players aged 18 and over. iPhone version in progress.</span></p>
+        <div class="actions">
+          <a class="btn solid" href="https://play.google.com/store/apps/details?id=com.redahayek.ronda"><span data-l="fr">Voir sur Google Play</span><span data-l="en">View on Google Play</span><span class="sr-only"> — RONDA YALLAH</span><span aria-hidden="true">↗</span></a>
+          <a class="btn ghost" href="ronda/"><span data-l="fr">Page du jeu</span><span data-l="en">Game page</span></a>
+        </div>
+      </div>
+    </article>
+  </div>
+  <div class="wrap upcoming-heading" id="nouveautes">
+    <p class="label"><span data-l="fr">Sorties récentes</span><span data-l="en">Recent releases</span></p>
+    <h3><span data-l="fr">Nos dernières sorties</span><span data-l="en">Our latest releases</span></h3>
+    <p class="lead"><span data-l="fr">VOLT RIFF et BRASIER ont passé l’examen de Google Play : ils sont maintenant disponibles sur Android.</span><span data-l="en">VOLT RIFF and BRASIER have passed Google Play review and are now available on Android.</span></p>
+  </div>
+  <div class="wrap">
+    <div class="duo">
+      <article class="app" aria-labelledby="voltriff-t">
+        <div class="shots tall">
+          <a href="assets/vr-concert.webp"><img src="assets/vr-concert.webp" width="720" height="1280" loading="lazy" alt="Volt Riff en concert : le guitariste sur scène, les notes défilent sur 4 cordes, combo ×4."></a>
+          <a href="assets/vr-tournee.webp"><img src="assets/vr-tournee.webp" width="720" height="1280" loading="lazy" alt="Volt Riff, écran Tournée : Rabat, Casablanca, Marrakech, Tanger, Lisbonne et Madrid."></a>
+          <a href="assets/vr-boutique.webp"><img src="assets/vr-boutique.webp" width="720" height="1280" loading="lazy" alt="Volt Riff, la boutique de guitares : quatre guitares avec leur prix en dollars du jeu."></a>
+        </div>
+        <div class="body">
+          <span class="chip"><i class="dot live" aria-hidden="true"></i><span data-l="fr">Disponible sur Google Play</span><span data-l="en">Available on Google Play</span></span>
+          <h3 id="voltriff-t">VOLT RIFF<small data-l="fr">Guitare rock</small><small data-l="en">Rock Guitar</small></h3>
+          <p class="tag"><span data-l="fr">Jeu de rythme à la guitare</span><span data-l="en">Guitar rhythm game</span></p>
+          <p>
+            <span data-l="fr">Les notes défilent sur 4 cordes, et le joueur les joue au bon moment pour enflammer la foule. La tournée traverse 20 villes, de Rabat à Londres, en passant par Casablanca, Paris et Tokyo. On compose sa tenue dans une garde-robe 3D et on collectionne les guitares.</span>
+            <span data-l="en">Notes scroll across 4 strings and you play them on the beat to fire up the crowd. The tour crosses 20 cities, from Rabat to London by way of Casablanca, Paris and Tokyo. Build your outfit in a 3D wardrobe and collect guitars.</span>
+          </p>
+          <ul class="mini">
+            <li><span data-l="fr">4 morceaux rock originaux</span><span data-l="en">4 original rock tracks</span></li>
+            <li><span data-l="fr">20 villes</span><span data-l="en">20 cities</span></li>
+            <li><span data-l="fr">25 guitares</span><span data-l="en">25 guitars</span></li>
+            <li><span data-l="fr">Mode bataille</span><span data-l="en">Battle mode</span></li>
+            <li><span data-l="fr">6 langues, dont l'arabe</span><span data-l="en">6 languages, including Arabic</span></li>
+          </ul>
+          <div class="actions"><a class="btn solid" href="https://play.google.com/store/apps/details?id=com.redahayek.voltriff"><span data-l="fr">Voir sur Google Play</span><span data-l="en">View on Google Play</span><span class="sr-only"> — VOLT RIFF</span><span aria-hidden="true">↗</span></a></div>
+        </div>
+      </article>
+      <article class="app" aria-labelledby="brasier-t">
+        <div class="shots wide">
+          <a href="assets/br-boss.webp"><img src="assets/br-boss.webp" width="1280" height="720" loading="lazy" alt="Brasier : combat contre Ferrox, une grue géante, sur les docks au coucher du soleil."></a>
+          <a href="assets/br-combat.webp"><img src="assets/br-combat.webp" width="1280" height="720" loading="lazy" alt="Brasier : un héros saute entre les conteneurs des docks en pixel art."></a>
+          <a href="assets/br-heros.webp"><img src="assets/br-heros.webp" width="1280" height="720" loading="lazy" alt="Brasier : écran de choix du héros, avec Roxy la mécanicienne et ses statistiques."></a>
+          <a href="assets/br-coop.webp"><img src="assets/br-coop.webp" width="1280" height="720" loading="lazy" alt="Brasier : écran « Partie avec les amis » pour jouer à plusieurs sur le même Wi-Fi."></a>
+        </div>
+        <div class="body">
+          <span class="chip"><i class="dot live" aria-hidden="true"></i><span data-l="fr">Disponible sur Google Play</span><span data-l="en">Available on Google Play</span></span>
+          <h3 id="brasier-t">BRASIER<small data-l="fr">Opération Ferraille</small><small data-l="en">Operation Scrapyard</small></h3>
+          <p class="tag"><span data-l="fr">Run &amp; gun d'arcade en pixel art</span><span data-l="en">Arcade pixel-art run &amp; gun</span></p>
+          <p>
+            <span data-l="fr">Les docks sont envahis par la ferraille. On court, on saute, on tire dans tous les sens, et tout le décor explose. Douze héros farfelus, chacun avec sa voix, affrontent des machines géantes, seuls ou à quatre en coopération sur le même Wi-Fi.</span>
+            <span data-l="en">The docks have been overrun by scrap. Run, jump, shoot in every direction and watch the scenery blow up. Twelve quirky heroes, each with their own voice, take on giant machines, solo or with up to four players in co-op on the same Wi-Fi.</span>
+          </p>
+          <ul class="mini">
+            <li><span data-l="fr">12 héros</span><span data-l="en">12 heroes</span></li>
+            <li><span data-l="fr">Coop jusqu'à 4</span><span data-l="en">Co-op for up to 4</span></li>
+            <li><span data-l="fr">Missions de 3 à 5 min</span><span data-l="en">3–5 min missions</span></li>
+            <li><span data-l="fr">6 langues</span><span data-l="en">6 languages</span></li>
+          </ul>
+          <div class="actions"><a class="btn solid" href="https://play.google.com/store/apps/details?id=com.brasier.operationferraille"><span data-l="fr">Voir sur Google Play</span><span data-l="en">View on Google Play</span><span class="sr-only"> — BRASIER</span><span aria-hidden="true">↗</span></a></div>
+        </div>
+      </article>
+    </div>
   </div>
   <div class="wrap" id="jeux-disponibles">
-    <h3 class="catalogue-label"><span data-l="fr">Disponibles sur Google Play</span><span data-l="en">Available on Google Play</span></h3>
+    <h3 class="catalogue-label"><span data-l="fr">Tout le catalogue sur Google Play</span><span data-l="en">The full catalogue on Google Play</span></h3>
     <div class="games-grid">
+      <article class="game-card" aria-labelledby="noyau-t">
+        <div class="game-title">
+          <img src="assets/noyau-icon.png" alt="" width="512" height="512" loading="lazy">
+          <h3 id="noyau-t">NOYAU<small><span data-l="fr">Sky Isles Defense</span><span data-l="en">Sky Isles Defense</span></small></h3>
+        </div>
+        <p class="tag"><span data-l="fr">Défense de tours · 3D</span><span data-l="en">Tower defence · 3D</span></p>
+        <p class="game-description"><span data-l="fr">Des monstres de cristal montent à l’assaut de votre île. Posez et améliorez vos tourelles sur dix îles volantes, jusqu’au boss de la dernière vague. Se joue d’une main.</span><span data-l="en">Crystal monsters storm your island. Place and upgrade turrets across ten floating islands, all the way to the final boss. Played one-handed.</span></p>
+        <p class="availability"><i class="dot live" aria-hidden="true"></i><span data-l="fr">Disponible sur Android</span><span data-l="en">Available on Android</span></p>
+        <a class="btn solid" href="https://play.google.com/store/apps/details?id=com.deuxcerveaux.noyau"><span data-l="fr">Voir sur Google Play</span><span data-l="en">View on Google Play</span><span class="sr-only"> — NOYAU</span><span aria-hidden="true">↗</span></a>
+      </article>
+      <article class="game-card" aria-labelledby="sheep-swirl-t">
+        <div class="game-title">
+          <img src="assets/sheep-swirl-icon.webp" alt="" width="512" height="512" loading="lazy">
+          <h3 id="sheep-swirl-t">SHEEP SWIRL<small><span data-l="fr">Puzzle de laine</span><span data-l="en">Wool Puzzle</span></small></h3>
+        </div>
+        <p class="tag"><span data-l="fr">Puzzle · couleurs</span><span data-l="en">Puzzle · colours</span></p>
+        <p class="game-description"><span data-l="fr">Tracez une boucle autour des moutons d’une même couleur pour tondre leur laine et remplir les commandes de tricot. Gare au loup, et appelez le chien de berger en cas de blocage.</span><span data-l="en">Draw a loop around sheep of the same colour to shear their wool and fill knitting orders. Watch out for the wolf, and call your sheepdog when you are stuck.</span></p>
+        <p class="availability"><i class="dot live" aria-hidden="true"></i><span data-l="fr">Disponible sur Android</span><span data-l="en">Available on Android</span></p>
+        <a class="btn solid" href="https://play.google.com/store/apps/details?id=com.redahayek.sheeploop"><span data-l="fr">Voir sur Google Play</span><span data-l="en">View on Google Play</span><span class="sr-only"> — SHEEP SWIRL</span><span aria-hidden="true">↗</span></a>
+      </article>
       <article class="game-card" aria-labelledby="boss-off-t">
         <div class="game-title">
           <img src="assets/boss-off-icon.png" alt="" width="512" height="512" loading="lazy">
@@ -461,83 +579,6 @@ footer a { color: var(--snow); text-decoration-color: var(--gold); text-underlin
       </article>
     </div>
     <p class="note catalogue-note"><span data-l="fr">La disponibilité peut varier selon votre pays et votre appareil. Consultez la fiche Google Play de chaque jeu.</span><span data-l="en">Availability may vary by country and device. Check each game’s Google Play listing.</span></p>
-  </div>
-  <div class="wrap upcoming-heading" id="testeurs">
-    <p class="label"><span data-l="fr">En cours d’examen</span><span data-l="en">Under review</span></p>
-    <h3><span data-l="fr">Nos prochaines sorties</span><span data-l="en">Our upcoming releases</span></h3>
-    <p class="lead"><span data-l="fr">Les versions de production de VOLT RIFF et BRASIER sont en cours d’examen par Google Play. Leur sortie publique attend la validation de Google.</span><span data-l="en">The production releases of VOLT RIFF and BRASIER are under review by Google Play. Their public release is awaiting Google’s approval.</span></p>
-  </div>
-  <div class="wrap">
-    <div class="duo">
-      <article class="app" aria-labelledby="voltriff-t">
-        <div class="shots tall">
-          <a href="assets/vr-concert.webp"><img src="assets/vr-concert.webp" width="720" height="1280" loading="lazy" alt="Volt Riff en concert : le guitariste sur scène, les notes défilent sur 4 cordes, combo ×4."></a>
-          <a href="assets/vr-tournee.webp"><img src="assets/vr-tournee.webp" width="720" height="1280" loading="lazy" alt="Volt Riff, écran Tournée : Rabat, Casablanca, Marrakech, Tanger, Lisbonne et Madrid."></a>
-          <a href="assets/vr-boutique.webp"><img src="assets/vr-boutique.webp" width="720" height="1280" loading="lazy" alt="Volt Riff, la boutique de guitares : quatre guitares avec leur prix en dollars du jeu."></a>
-        </div>
-        <div class="body">
-          <span class="chip"><i class="dot test" aria-hidden="true"></i><span data-l="fr">Sortie en cours d’examen</span><span data-l="en">Release under review</span></span>
-          <h3 id="voltriff-t">VOLT RIFF<small data-l="fr">Guitare rock</small><small data-l="en">Rock Guitar</small></h3>
-          <p class="tag"><span data-l="fr">Jeu de rythme à la guitare</span><span data-l="en">Guitar rhythm game</span></p>
-          <p>
-            <span data-l="fr">Les notes défilent sur 4 cordes, et le joueur les joue au bon moment pour enflammer la foule. La tournée traverse 20 villes, de Rabat à Londres, en passant par Casablanca, Paris et Tokyo. On compose sa tenue dans une garde-robe 3D et on collectionne les guitares.</span>
-            <span data-l="en">Notes scroll across 4 strings and you play them on the beat to fire up the crowd. The tour crosses 20 cities, from Rabat to London by way of Casablanca, Paris and Tokyo. Build your outfit in a 3D wardrobe and collect guitars.</span>
-          </p>
-          <ul class="mini">
-            <li><span data-l="fr">4 morceaux rock originaux</span><span data-l="en">4 original rock tracks</span></li>
-            <li><span data-l="fr">20 villes</span><span data-l="en">20 cities</span></li>
-            <li><span data-l="fr">25 guitares</span><span data-l="en">25 guitars</span></li>
-            <li><span data-l="fr">Mode bataille</span><span data-l="en">Battle mode</span></li>
-            <li><span data-l="fr">6 langues, dont l'arabe</span><span data-l="en">6 languages, including Arabic</span></li>
-          </ul>
-          <p class="state"><span data-l="fr">Version de production en cours d’examen par Google Play. Le lien public sera ajouté après sa mise à disposition.</span><span data-l="en">Production release under review by Google Play. A public link will be added once it is available.</span></p>
-        </div>
-      </article>
-      <article class="app" aria-labelledby="brasier-t">
-        <div class="shots wide">
-          <a href="assets/br-boss.webp"><img src="assets/br-boss.webp" width="1280" height="720" loading="lazy" alt="Brasier : combat contre Ferrox, une grue géante, sur les docks au coucher du soleil."></a>
-          <a href="assets/br-combat.webp"><img src="assets/br-combat.webp" width="1280" height="720" loading="lazy" alt="Brasier : un héros saute entre les conteneurs des docks en pixel art."></a>
-          <a href="assets/br-heros.webp"><img src="assets/br-heros.webp" width="1280" height="720" loading="lazy" alt="Brasier : écran de choix du héros, avec Roxy la mécanicienne et ses statistiques."></a>
-          <a href="assets/br-coop.webp"><img src="assets/br-coop.webp" width="1280" height="720" loading="lazy" alt="Brasier : écran « Partie avec les amis » pour jouer à plusieurs sur le même Wi-Fi."></a>
-        </div>
-        <div class="body">
-          <span class="chip"><i class="dot test" aria-hidden="true"></i><span data-l="fr">Sortie en cours d’examen</span><span data-l="en">Release under review</span></span>
-          <h3 id="brasier-t">BRASIER<small data-l="fr">Opération Ferraille</small><small data-l="en">Operation Scrapyard</small></h3>
-          <p class="tag"><span data-l="fr">Run &amp; gun d'arcade en pixel art</span><span data-l="en">Arcade pixel-art run &amp; gun</span></p>
-          <p>
-            <span data-l="fr">Les docks sont envahis par la ferraille. On court, on saute, on tire dans tous les sens, et tout le décor explose. Douze héros farfelus, chacun avec sa voix, affrontent des machines géantes, seuls ou à quatre en coopération sur le même Wi-Fi.</span>
-            <span data-l="en">The docks have been overrun by scrap. Run, jump, shoot in every direction and watch the scenery blow up. Twelve quirky heroes, each with their own voice, take on giant machines, solo or with up to four players in co-op on the same Wi-Fi.</span>
-          </p>
-          <ul class="mini">
-            <li><span data-l="fr">12 héros</span><span data-l="en">12 heroes</span></li>
-            <li><span data-l="fr">Coop jusqu'à 4</span><span data-l="en">Co-op for up to 4</span></li>
-            <li><span data-l="fr">Missions de 3 à 5 min</span><span data-l="en">3–5 min missions</span></li>
-            <li><span data-l="fr">6 langues</span><span data-l="en">6 languages</span></li>
-          </ul>
-          <p class="state"><span data-l="fr">Version de production en cours d’examen par Google Play. Le lien public sera ajouté après sa mise à disposition.</span><span data-l="en">Production release under review by Google Play. A public link will be added once it is available.</span></p>
-        </div>
-      </article>
-    </div>
-  </div>
-  <div class="wrap internal-project" id="noyau">
-    <article class="game-card" aria-labelledby="noyau-t">
-      <div class="game-title">
-        <img src="assets/noyau-icon.png" alt="" width="512" height="512" loading="lazy">
-        <h3 id="noyau-t">NOYAU<small><span data-l="fr">Défense en 3D · Android</span><span data-l="en">3D defence · Android</span></small></h3>
-      </div>
-      <p class="game-description"><span data-l="fr">Un jeu de défense en 3D pour Android. Placez vos tourelles pour protéger la base des vagues ennemies.</span><span data-l="en">A 3D defence game for Android. Place your turrets to protect the base from waves of enemies.</span></p>
-      <p class="availability"><i class="dot test" aria-hidden="true"></i><span data-l="fr">En test interne, non disponible publiquement.</span><span data-l="en">In internal testing, not publicly available.</span></p>
-    </article>
-  </div>
-  <div class="wrap internal-project" id="ronda">
-    <article class="game-card" aria-labelledby="ronda-t">
-      <div class="game-title">
-        <img src="assets/ronda-icon.png" alt="" width="512" height="512" loading="lazy">
-        <h3 id="ronda-t">RONDA YALLAH<small><span data-l="fr">Jeu de cartes marocain · Android</span><span data-l="en">Moroccan card game · Android</span></small></h3>
-      </div>
-      <p class="game-description"><span data-l="fr">La ronda comme au café, à deux, trois ou quatre, en ligne avec ses amis ou contre l'ordinateur. Les personnages parlent en darija.</span><span data-l="en">Ronda, the Moroccan café card game, for 2 to 4 players, online with friends or offline against the computer, with characters who speak Darija.</span></p>
-      <p class="availability"><i class="dot test" aria-hidden="true"></i><span data-l="fr">En test, non disponible publiquement.</span><span data-l="en">In testing, not publicly available.</span> <a href="ronda/"><span data-l="fr">Page du jeu</span><span data-l="en">Game page</span></a></p>
-    </article>
   </div>
 </section>
 
@@ -644,17 +685,17 @@ footer a { color: var(--snow); text-decoration-color: var(--gold); text-underlin
           <tr>
             <th scope="row">Claude</th>
             <td><span data-l="fr">Conception, écriture et code, avec Claude Code</span><span data-l="en">Design, writing and code, with Claude Code</span></td>
-            <td><span data-l="fr">Le code et les tests de Lumen Drift ; l'audit et les corrections de Volt Riff et Brasier</span><span data-l="en">Lumen Drift's code and tests; the audit and fixes of Volt Riff and Brasier</span></td>
+            <td><span data-l="fr">Le code, le serveur et les tests de Ronda Yallah ; le code de Lumen Drift ; l'audit et les corrections de Volt Riff et Brasier</span><span data-l="en">Ronda Yallah's code, server and tests; Lumen Drift's code; the audit and fixes of Volt Riff and Brasier</span></td>
           </tr>
           <tr>
             <th scope="row">ElevenLabs</th>
             <td><span data-l="fr">Voix, bruitages et ambiances</span><span data-l="en">Voices, sound effects and ambiences</span></td>
-            <td><span data-l="fr">Les répliques et bruitages de Brasier ; les ambiances et la voix de MNÉMÉ dans Lumen Drift.</span><span data-l="en">Character lines and sound effects for Brasier; ambience and MNÉMÉ’s voice in Lumen Drift.</span></td>
+            <td><span data-l="fr">Les voix en darija des personnages de Ronda Yallah ; les répliques et bruitages de Brasier ; la voix de MNÉMÉ dans Lumen Drift.</span><span data-l="en">The Darija voices of Ronda Yallah’s characters; character lines and sound effects for Brasier; MNÉMÉ’s voice in Lumen Drift.</span></td>
           </tr>
           <tr>
             <th scope="row">Suno</th>
             <td><span data-l="fr">Musique</span><span data-l="en">Music</span></td>
-            <td><span data-l="fr">Trois des quatre morceaux de Volt Riff, et le thème de Lumen Drift</span><span data-l="en">Three of Volt Riff's four tracks, and the Lumen Drift theme</span></td>
+            <td><span data-l="fr">Les ambiances de café de Ronda Yallah, trois des quatre morceaux de Volt Riff, et le thème de Lumen Drift</span><span data-l="en">Ronda Yallah's café ambiences, three of Volt Riff's four tracks, and the Lumen Drift theme</span></td>
           </tr>
           <tr>
             <th scope="row">OpenArt</th>
@@ -674,7 +715,7 @@ footer a { color: var(--snow); text-decoration-color: var(--gold); text-underlin
           <tr>
             <th scope="row">Unity, Godot</th>
             <td><span data-l="fr">Moteurs de jeu</span><span data-l="en">Game engines</span></td>
-            <td><span data-l="fr">Brasier et Lumen Drift sur Unity 6, Volt Riff sur Godot 4</span><span data-l="en">Brasier and Lumen Drift on Unity 6, Volt Riff on Godot 4</span></td>
+            <td><span data-l="fr">Ronda Yallah, Brasier et Lumen Drift sur Unity, Volt Riff sur Godot 4</span><span data-l="en">Ronda Yallah, Brasier and Lumen Drift on Unity, Volt Riff on Godot 4</span></td>
           </tr>
         </tbody>
       </table>

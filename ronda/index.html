@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Ronda Yallah · Atlas Forge Studios</title>
-<meta name="description" content="Ronda Yallah, le jeu de cartes marocain d'Atlas Forge Studios : à deux, trois ou quatre, en ligne avec ses amis ou contre l'ordinateur.">
+<meta name="description" content="Ronda Yallah, d'Atlas Forge Studios : neuf jeux du café marocain dans une seule appli Android (Ronda, Touti, Hezz Jouj, Belote, Rami, Dama, Dominos, Parchís, Zim Boum Bah), en ligne ou contre l'ordinateur, avec des voix en darija.">
 <meta name="theme-color" content="#0D131B">
 <link rel="canonical" href="https://atlasforge-studios.com/ronda/">
 <link rel="icon" type="image/png" href="../assets/favicon.png">
@@ -39,6 +39,13 @@ hr { border: 0; border-top: 1px solid var(--rule); margin: 48px 0 8px; }
 footer { color: var(--mist); font-size: 0.88rem; border-top: 1px solid var(--rule); margin-top: 48px; padding-top: 18px; }
 ul, ol { padding-left: 1.3em; margin: 0 0 12px; }
 li { margin-bottom: 6px; }
+.btn { display: inline-flex; align-items: center; gap: 8px; margin: 18px 0 6px; padding: 12px 18px; border-radius: 6px; background: var(--gold); color: var(--ink); font-weight: 600; text-decoration: none; }
+.btn:hover { background: #F4A12E; }
+.shots { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 10px; margin: 18px 0 6px; }
+.shots figure { margin: 0; }
+.shots img { width: 100%; height: auto; border-radius: 8px; border: 1px solid var(--rule); }
+.shots figcaption { color: var(--mist); font-size: 0.85rem; text-align: center; margin-top: 4px; }
+@media (max-width: 560px) { .shots { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
 section.resume { border: 1px solid var(--rule); border-radius: 10px; padding: 4px 16px 12px; margin-top: 24px; }
 </style>
 </head>
@@ -47,24 +54,59 @@ section.resume { border: 1px solid var(--rule); border-radius: 10px; padding: 4p
   <a class="back" href="../"><img src="../assets/emblem-96.webp" alt="" width="42" height="28">Atlas Forge Studios</a>
   <style>.hero{display:flex;gap:20px;align-items:center;margin-top:28px}.hero img{width:112px;height:112px;border-radius:22px;flex:none}.hero h1{margin:0}.links a{display:block;padding:12px 0;border-bottom:1px solid var(--rule)}@media(max-width:480px){.hero{flex-direction:column;align-items:flex-start}}</style>
   <div class="hero">
-    <img src="../assets/ronda-icon.png" width="512" height="512" alt="Icône de Ronda Yallah : trois cartes espagnoles devant un zellige vert et or.">
-    <div><h1>Ronda Yallah</h1><p class="meta">Jeu de cartes marocain · Android · bientôt sur Google Play</p></div>
+    <img src="../assets/ronda-icon.png" width="512" height="512" alt="Icône de Ronda Yallah.">
+    <div><h1>Ronda Yallah</h1><p class="meta">Cartes et jeux marocains · Android · sur Google Play depuis le 3 décembre 2026</p></div>
   </div>
+  <a class="btn" href="https://play.google.com/store/apps/details?id=com.redahayek.ronda">Télécharger sur Google Play · Get it on Google Play <span aria-hidden="true">↗</span></a>
+
+  <section class="shots" aria-label="Captures du jeu">
+      <figure><a href="../assets/ry-accueil.webp"><img src="../assets/ry-accueil.webp" width="720" height="1280" loading="lazy" alt="L’accueil : un jeu à la fois, ici la Ronda."></a><figcaption>Accueil</figcaption></figure>
+      <figure><a href="../assets/ry-ronda.webp"><img src="../assets/ry-ronda.webp" width="720" height="1280" loading="lazy" alt="Une partie de Ronda à quatre."></a><figcaption>Ronda</figcaption></figure>
+      <figure><a href="../assets/ry-touti.webp"><img src="../assets/ry-touti.webp" width="720" height="1280" loading="lazy" alt="Les enchères du Touti."></a><figcaption>Touti</figcaption></figure>
+      <figure><a href="../assets/ry-belote.webp"><img src="../assets/ry-belote.webp" width="720" height="1280" loading="lazy" alt="Une partie de Belote."></a><figcaption>Belote</figcaption></figure>
+      <figure><a href="../assets/ry-rami.webp"><img src="../assets/ry-rami.webp" width="720" height="1280" loading="lazy" alt="Une partie de Rami."></a><figcaption>Rami</figcaption></figure>
+      <figure><a href="../assets/ry-dominos.webp"><img src="../assets/ry-dominos.webp" width="720" height="1280" loading="lazy" alt="Une partie de Dominos."></a><figcaption>Dominos</figcaption></figure>
+      <figure><a href="../assets/ry-parchis.webp"><img src="../assets/ry-parchis.webp" width="720" height="1280" loading="lazy" alt="Une partie de Parchís à quatre."></a><figcaption>Parchís</figcaption></figure>
+      <figure><a href="../assets/ry-dama.webp"><img src="../assets/ry-dama.webp" width="720" height="1280" loading="lazy" alt="Une partie de Dama."></a><figcaption>Dama</figcaption></figure>
+  </section>
 
   <article lang="fr">
     <h2>Le jeu</h2>
-    <p>La ronda, comme au café : darba, tringa, missa, à deux, à trois ou à quatre (2 contre 2). On joue en ligne avec ses amis ou contre l'ordinateur quand on n'a pas de connexion. Les personnages parlent en darija.</p>
-    <p>Les mises se font en Dryal, une monnaie du jeu sans aucune valeur en argent réel : on ne peut ni les retirer ni les échanger. Jeu réservé aux 18 ans et plus.</p>
-    <p>Le jeu est en test avec un petit groupe de joueurs. Le lien Google Play sera ajouté à sa sortie.</p>
+    <p>Ronda Yallah, c’est le café marocain sur le téléphone. Neuf jeux qu’on joue au Maroc, réunis dans une seule appli :</p>
+    <ul>
+      <li><b>Ronda</b>, avec la carta de 40 cartes, à deux, trois ou quatre : darba, t3awida, missa, tringa, les règles comme au bled ;</li>
+      <li><b>Touti</b> (Chouti), en équipes de deux, avec enchères, contrat et atout ;</li>
+      <li><b>Hezz Jouj</b>, <b>Belote</b>, <b>Rami</b>, <b>Dama</b>, <b>Dominos</b>, <b>Parchís</b> et <b>Zim Boum Bah</b>.</li>
+    </ul>
+    <h2>Ce qui le rend différent</h2>
+    <ul>
+      <li>Des personnages qui parlent en darija, avec des centaines de répliques : ils disent le prénom du joueur, le taquinent et commandent le thé.</li>
+      <li>Des tables en ligne de deux à quatre, des tables privées par code et des invitations par WhatsApp, pour jouer en famille entre Casablanca, Paris, Bruxelles, Madrid ou Amsterdam.</li>
+      <li>Sans réseau, on joue contre l’ordinateur. Les joueurs IA sont toujours signalés comme tels.</li>
+      <li>Messages vocaux à table, avec de quoi couper, bloquer et signaler un joueur.</li>
+      <li>Classements par saisons, tournois, avatars et objets décoratifs.</li>
+      <li>Interface en darija, arabe, français, anglais et espagnol. Version iPhone en préparation.</li>
+    </ul>
+    <p>Les mises se font en Dryal, une monnaie du jeu sans aucune valeur en argent réel : on ne peut ni en acheter sur Android, ni les retirer, ni les échanger. Aucun gain d’argent. Jeu réservé aux 18 ans et plus.</p>
   </article>
 
   <article lang="en">
     <h2>The game</h2>
-    <p>Ronda, the Moroccan café card game, for 2, 3 or 4 players (2 vs 2), online with friends or offline against the computer. Stakes use Dryal, an in-game currency with no real-money value. For players aged 18 and over. Currently in testing; the Google Play link will be added at release.</p>
+    <p>Ronda Yallah brings the Moroccan café to your phone: nine games played in Morocco, in one app. Ronda with the 40-card Spanish deck for 2, 3 or 4 players, Touti, Hezz Jouj, Belote, Rami, Dama, Dominoes, Parchís and Zim Boum Bah.</p>
+    <ul>
+      <li>Characters who speak Moroccan Darija, with hundreds of voiced lines: they call players by name, tease and order tea.</li>
+      <li>Online tables for 2 to 4 players, private tables with a code and WhatsApp invitations, to play with family across Morocco and Europe.</li>
+      <li>Offline play against the computer; AI players are always marked as AI.</li>
+      <li>Voice messages at the table, with tools to mute, block and report players.</li>
+      <li>Seasonal leaderboards, tournaments, avatars and cosmetic items.</li>
+      <li>Available in Darija, Arabic, French, English and Spanish. iPhone version in progress.</li>
+    </ul>
+    <p>Stakes use Dryal, an in-game currency with no real-money value: it cannot be bought on Android, withdrawn or exchanged. No real-money prizes. For players aged 18 and over.</p>
   </article>
 
   <h2>Pages utiles · Useful links</h2>
   <nav class="links">
+    <a href="https://play.google.com/store/apps/details?id=com.redahayek.ronda">Google Play</a>
     <a href="../confidentialite/ronda.html">Politique de confidentialité · Privacy policy · Política de privacidad</a>
     <a href="supprimer-mon-compte.html">Supprimer mon compte · Delete my account · Eliminar mi cuenta</a>
     <a href="mailto:contact@atlasforge-studios.com">Contact : contact@atlasforge-studios.com</a>
