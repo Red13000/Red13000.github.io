@@ -82,7 +82,9 @@ return '<span class="card" dir="ltr" role="img" aria-label="'+(n||'?')+'"><svg v
 }
 const online=/^https?:$/.test(location.protocol);
 const referrals=['facebook','instagram','youtube','whatsapp','tiktok'];
-const source=new URLSearchParams(location.search).get('via');
+const source=(new URLSearchParams(location.search).get('via')||'').toLowerCase();
+const channel=referrals.includes(source)?source:'atlasforge';
+const fullGame='https://jouer.atlasforge-studios.com/jouer/?via='+channel;
 const offer=new URL($('#download').href);
 if(referrals.includes(source)){
   offer.searchParams.set('referrer','utm_source='+source+'&utm_medium=social&utm_campaign=ronda_defi');
@@ -118,7 +120,7 @@ const board=()=>'<div class="table"><div class="strip label">'+t('Sur la table',
 function render(){
 document.documentElement.lang=darija?'ary':'fr';document.documentElement.dir=darija?'rtl':'ltr';
 $('#lang').textContent=t('الدارجة','Français');
-$('#guide').href=darija?'../ar/':'../entre-amis/';
+$('#guide').href=(darija?'../ar/':'../entre-amis/')+'?via='+channel;
 $('#guide').textContent=t('Créer une table privée','كيفاش نصايب طبلة خاصة؟');
 const host=$('#app');
 let out='';
@@ -129,7 +131,7 @@ out+='<div>'+btn('new',t('Créer mon défi','نصايب التحدي ديالي'
 }else if(stage==='result'){
 const won=picked===secret;
 const their=picked===3?'3':'7 · 10 · 11',left=picked===3?'7 · 10 · 11':'3';
-out='<div class="label strip">'+t('Le verdict','النتيجة')+'</div><h1>'+ (won?t('Tu m’as bloqué !','حبستيني!'):t('Missa pour moi !','درت ميسة!'))+'</h1><div class="mid score"><div><span class="label">'+t('Toi','نتا')+'</span>'+card(picked)+'</div><div><span class="label">'+t('Moi','أنا')+'</span>'+card(secret)+'</div></div><div class="result"><p>'+t('Tu prends <b>'+their+'</b>. Il reste <b>'+left+'</b>.','شديتي <b>'+f(their)+'</b>. بقى فالطبلة <b>'+f(left)+'</b>.')+'</p><p>'+(won?t('Mon '+secret+' ne prend rien. Tu as deviné ma carte.','الورقة ديالي ما شدّات والو. عرفتي شنو خبّيت!'):t('Avec mon '+secret+', je ramasse tout ce qui reste.','بالورقة ديالي جمعت كلشي.'))+'</p></div>'+btn('new',t('À mon tour de cacher une carte','دابا نوبتي نخبّي ورقة'))+'<a href="'+playStore+'" class="cta secondary" target="_blank" rel="noopener noreferrer">'+t('Jouer une vraie partie sur Android ↗','نلعب الروندا فـ أندرويد ↗')+'</a><p class="sub">'+t('Dans Ronda Yallah, crée une table privée et envoie son code à ton ami.','فـ روندا يلاه، حلّ طبلة خاصة وصيفط الكود لصاحبك.')+'</p>'+btn('back',t('Revoir le défi','نعاود نشوف التحدي'),'next');
+out='<div class="label strip">'+t('Le verdict','النتيجة')+'</div><h1>'+ (won?t('Tu m’as bloqué !','حبستيني!'):t('Missa pour moi !','درت ميسة!'))+'</h1><div class="mid score"><div><span class="label">'+t('Toi','نتا')+'</span>'+card(picked)+'</div><div><span class="label">'+t('Moi','أنا')+'</span>'+card(secret)+'</div></div><div class="result"><p>'+t('Tu prends <b>'+their+'</b>. Il reste <b>'+left+'</b>.','شديتي <b>'+f(their)+'</b>. بقى فالطبلة <b>'+f(left)+'</b>.')+'</p><p>'+(won?t('Mon '+secret+' ne prend rien. Tu as deviné ma carte.','الورقة ديالي ما شدّات والو. عرفتي شنو خبّيت!'):t('Avec mon '+secret+', je ramasse tout ce qui reste.','بالورقة ديالي جمعت كلشي.'))+'</p></div>'+'<a class="cta" href="'+fullGame+'">'+t('Jouer à la Ronda sans installation','نلعب الروندا بلا تثبيت')+'</a><p class="sub">'+t('Environ 60 Mo au premier lancement.','تقريباً 60 ميغا فأول مرة.')+'</p>'+btn('new',t('À mon tour de cacher une carte','دابا نوبتي نخبّي ورقة'),'cta secondary')+'<a href="'+playStore+'" class="cta secondary" target="_blank" rel="noopener noreferrer">'+t('Installer sur Google Play ↗','نثبّت اللعبة من Google Play ↗')+'</a><p class="sub">'+t('Dans Ronda Yallah, crée une table privée et envoie son code à ton ami.','فـ روندا يلاه، حلّ طبلة خاصة وصيفط الكود لصاحبك.')+'</p>'+btn('back',t('Revoir le défi','نعاود نشوف التحدي'),'next');
 }else if(stage==='create'){
 out='<div class="label strip">'+t('À toi de piéger un ami','دابا نوبتك')+'</div><h1>'+t('Cache ta carte','خبّي ورقتك')+'</h1><p class="lead">'+t('Ton ami jouera en premier. S’il choisit l’autre carte, tu feras missa.','صاحبك غيلعب هو اللول. إلا اختار الورقة الأخرى غادي دير ميسة.')+'</p>'+board()+choices('hide')+btn('back',t('Retour','رجوع'),'next');
 }else if(stage==='send'){
