@@ -3,8 +3,16 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>Ronda Yallah · Atlas Forge Studios</title>
-<meta name="description" content="Ronda Yallah, d'Atlas Forge Studios : neuf jeux du café marocain dans une seule appli Android (Ronda, Touti, Hezz Jouj, Belote, Rami, Dama, Dominos, Parchís, Zim Boum Bah), en ligne ou contre l'ordinateur, avec des voix en darija.">
+<title>Ronda Yallah – Ronda marocaine en ligne entre amis sur Android</title>
+<meta name="description" content="Joue à la Ronda marocaine à 2, 3 ou 4, invite tes proches sur WhatsApp et retrouve neuf jeux de café avec des voix en darija. Essaie le défi 3 ou 7.">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Atlas Forge Studios">
+<meta property="og:url" content="https://atlasforge-studios.com/ronda/">
+<meta property="og:title" content="Ronda Yallah – Ronda marocaine en ligne entre amis sur Android">
+<meta property="og:description" content="Joue à la Ronda marocaine à 2, 3 ou 4, invite tes proches sur WhatsApp et retrouve neuf jeux de café avec des voix en darija. Essaie le défi 3 ou 7.">
+<meta property="og:image" content="https://atlasforge-studios.com/assets/ronda-icon.png">
+<meta property="og:image:alt" content="Ronda Yallah">
+<meta name="twitter:card" content="summary">
 <meta name="theme-color" content="#0D131B">
 <link rel="canonical" href="https://atlasforge-studios.com/ronda/">
 <link rel="icon" type="image/png" href="../assets/favicon.png">
@@ -48,6 +56,7 @@ li { margin-bottom: 6px; }
 @media (max-width: 560px) { .shots { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
 section.resume { border: 1px solid var(--rule); border-radius: 10px; padding: 4px 16px 12px; margin-top: 24px; }
 </style>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "MobileApplication", "name": "Ronda Yallah", "url": "https://atlasforge-studios.com/ronda/", "operatingSystem": "Android", "applicationCategory": "GameApplication", "inLanguage": ["ar-MA", "ar", "fr", "es", "en"], "installUrl": "https://play.google.com/store/apps/details?id=com.redahayek.ronda", "image": "https://atlasforge-studios.com/assets/ronda-icon.png", "author": {"@type": "Organization", "name": "Atlas Forge Studios", "url": "https://atlasforge-studios.com/"}, "screenshot": "https://atlasforge-studios.com/assets/ry-ronda.webp"}</script>
 </head>
 <body>
 <main>
@@ -55,10 +64,24 @@ section.resume { border: 1px solid var(--rule); border-radius: 10px; padding: 4p
   <style>.hero{display:flex;gap:20px;align-items:center;margin-top:28px}.hero img{width:112px;height:112px;border-radius:22px;flex:none}.hero h1{margin:0}.links a{display:block;padding:12px 0;border-bottom:1px solid var(--rule)}@media(max-width:480px){.hero{flex-direction:column;align-items:flex-start}}</style>
   <div class="hero">
     <img src="../assets/ronda-icon.png" width="512" height="512" alt="Icône de Ronda Yallah.">
-    <div><h1>Ronda Yallah</h1><p class="meta">Cartes et jeux marocains · Android · sur Google Play depuis le 3 décembre 2026</p></div>
+    <div><h1>Ronda Yallah</h1><p class="meta">9 jeux marocains sur Android · Voix en darija · 18+</p></div>
   </div>
-  <a class="btn" href="https://play.google.com/store/apps/details?id=com.redahayek.ronda">Télécharger sur Google Play · Get it on Google Play <span aria-hidden="true">↗</span></a>
+  <p style="margin-top:20px">À deux, trois ou quatre, jouez à la Ronda marocaine en ligne. Ouvre une table privée et envoie le lien sur WhatsApp. Tes proches pourront te rejoindre avec le code de la table.</p>
+  <a class="btn" href="https://play.google.com/store/apps/details?id=com.redahayek.ronda&amp;referrer=utm_source%3Datlasforge%26utm_medium%3Downed%26utm_campaign%3Dronda_jeu">Télécharger sur Google Play <span aria-hidden="true">↗</span></a>
 
+  <style>
+    .ry-choice{margin:16px 0 22px;padding:18px 20px;background:linear-gradient(112deg,#0c493b,#0b322e);border:1px solid #488b70;border-radius:14px}
+    .ry-choice h2{margin:0 0 7px;font-size:1.3rem;color:#ffdc91}
+    .ry-choice p{color:#f6eedb;font-size:1rem;line-height:1.45}
+    .ry-choice a,.ry-help a{font-weight:600;display:inline-block;padding:6px 0;color:#ffda8c}
+    .ry-help{display:flex;flex-wrap:wrap;align-items:center;gap:0 22px}
+  </style>
+  <nav class="ry-help" aria-label="Jouer entre amis"><a href="entre-amis/">Inviter un ami à une table privée</a><a href="ar/" lang="ar" dir="rtl">كيف تلعب الروندا مع أصدقائك؟</a></nav>
+  <section class="ry-choice">
+    <h2>Le défi de la missa</h2>
+    <p>Ton ami a caché un 3 ou un 7. Choisis ta carte avant lui. S’il vide la table au coup suivant, il gagne le défi.</p>
+    <a href="defi/">Jouer le défi 3 ou 7 sans installation →</a>
+  </section>
   <section class="shots" aria-label="Captures du jeu">
       <figure><a href="../assets/ry-accueil.webp"><img src="../assets/ry-accueil.webp" width="720" height="1280" loading="lazy" alt="L’accueil : un jeu à la fois, ici la Ronda."></a><figcaption>Accueil</figcaption></figure>
       <figure><a href="../assets/ry-ronda.webp"><img src="../assets/ry-ronda.webp" width="720" height="1280" loading="lazy" alt="Une partie de Ronda à quatre."></a><figcaption>Ronda</figcaption></figure>
@@ -71,7 +94,7 @@ section.resume { border: 1px solid var(--rule); border-radius: 10px; padding: 4p
   </section>
 
   <article lang="fr">
-    <h2>Le jeu</h2>
+    <h2>Les neuf jeux du café marocain</h2>
     <p>Ronda Yallah, c’est le café marocain sur le téléphone. Neuf jeux qu’on joue au Maroc, réunis dans une seule appli :</p>
     <ul>
       <li><b>Ronda</b>, avec la carta de 40 cartes, à deux, trois ou quatre : darba, t3awida, missa, tringa, les règles comme au bled ;</li>
@@ -90,6 +113,11 @@ section.resume { border: 1px solid var(--rule); border-radius: 10px; padding: 4p
     <p>Les mises se font en Dryal, une monnaie du jeu sans aucune valeur en argent réel : on ne peut ni en acheter sur Android, ni les retirer, ni les échanger. Aucun gain d’argent. Jeu réservé aux 18 ans et plus.</p>
   </article>
 
+  <article lang="ar" dir="rtl">
+    <h2>روندا يالله على أندرويد</h2>
+    <p>العب الروندا المغربية مع أصدقائك في طاولة خاصة، أو مع الكمبيوتر بلا إنترنت. تضم اللعبة تسع ألعاب من المقهى المغربي، من بينها الضامة والدومينو والبارتشيس، بأصوات بالدارجة المغربية.</p>
+    <p><a href="ar/">طريقة إنشاء طاولة ودعوة الأصدقاء</a> · <a href="defi/#ar">تحدّي 3 أو 7 بالدارجة</a></p>
+  </article>
   <article lang="en">
     <h2>The game</h2>
     <p>Ronda Yallah brings the Moroccan café to your phone: nine games played in Morocco, in one app. Ronda with the 40-card Spanish deck for 2, 3 or 4 players, Touti, Hezz Jouj, Belote, Rami, Dama, Dominoes, Parchís and Zim Boum Bah.</p>
@@ -106,7 +134,7 @@ section.resume { border: 1px solid var(--rule); border-radius: 10px; padding: 4p
 
   <h2>Pages utiles · Useful links</h2>
   <nav class="links">
-    <a href="https://play.google.com/store/apps/details?id=com.redahayek.ronda">Google Play</a>
+    <a href="https://play.google.com/store/apps/details?id=com.redahayek.ronda&amp;referrer=utm_source%3Datlasforge%26utm_medium%3Downed%26utm_campaign%3Dronda_jeu">Google Play</a>
     <a href="../confidentialite/ronda.html">Politique de confidentialité · Privacy policy · Política de privacidad</a>
     <a href="supprimer-mon-compte.html">Supprimer mon compte · Delete my account · Eliminar mi cuenta</a>
     <a href="mailto:contact@atlasforge-studios.com">Contact : contact@atlasforge-studios.com</a>
